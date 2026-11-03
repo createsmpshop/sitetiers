@@ -18,7 +18,9 @@
  {
   "nick": "alaotv",
   "t": {
-   "spearmace": "LT2"
+   "beast": "LT4",
+   "spearmace": "LT2",
+   "nethpot": "LT5"
   },
   "c": "RU"
  }
